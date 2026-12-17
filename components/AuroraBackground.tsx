@@ -1,24 +1,15 @@
-// Matches DEFAULT_AMBIENT_PALETTE in src/constants/theme.ts — Resona's signature violet aurora.
-const DEFAULT_COLORS = ['#8b7fd4', '#a594ff', '#7c3aed', '#6366f1', '#c084fc', '#9333ea'];
-
-type AuroraBackgroundProps = {
-    colors?: string[];
-    className?: string;
-};
-
-export default function AuroraBackground({ colors = DEFAULT_COLORS, className = '' }: AuroraBackgroundProps) {
-    const [c0, c1, c2, c3] = colors;
-
+// Resona's signature aurora. Colors follow the active mode through CSS variables, so it glides on switch.
+export default function AuroraBackground({ className = '' }: { className?: string }) {
     return (
-        <div className={`pointer-events-none absolute inset-0 overflow-hidden ${className}`}>
+        <div className={`pointer-events-none absolute inset-0 overflow-hidden ${className}`} aria-hidden="true">
             <div
                 className="absolute -inset-[25%] animate-drift opacity-80 blur-[90px]"
                 style={{
                     background: `
-                        radial-gradient(circle at 22% 28%, ${c0}59, transparent 34%),
-                        radial-gradient(circle at 78% 18%, ${c1}4d, transparent 32%),
-                        radial-gradient(circle at 62% 68%, ${c2}42, transparent 38%),
-                        radial-gradient(circle at 25% 82%, ${c3}33, transparent 34%)
+                        radial-gradient(circle at 22% 28%, color-mix(in oklab, var(--color-accent) 38%, transparent), transparent 34%),
+                        radial-gradient(circle at 78% 18%, color-mix(in oklab, var(--color-accent-bright) 30%, transparent), transparent 32%),
+                        radial-gradient(circle at 62% 68%, color-mix(in oklab, var(--color-accent-deep) 30%, transparent), transparent 38%),
+                        radial-gradient(circle at 25% 82%, color-mix(in oklab, var(--color-accent) 22%, transparent), transparent 34%)
                     `,
                 }}
             />

@@ -78,3 +78,80 @@ export function PlayStoreIcon({ className }: IconProps) {
         </svg>
     );
 }
+
+export function PlayIcon({ className }: IconProps) {
+    return (
+        <svg viewBox="0 0 24 24" fill="currentColor" className={className} aria-hidden="true">
+            <path d="M8 5.5v13a1 1 0 0 0 1.52.85l10.4-6.5a1 1 0 0 0 0-1.7L9.52 4.65A1 1 0 0 0 8 5.5Z" />
+        </svg>
+    );
+}
+
+export function PauseIcon({ className }: IconProps) {
+    return (
+        <svg viewBox="0 0 24 24" fill="currentColor" className={className} aria-hidden="true">
+            <rect x="6.5" y="5" width="4" height="14" rx="1.2" />
+            <rect x="13.5" y="5" width="4" height="14" rx="1.2" />
+        </svg>
+    );
+}
+
+export function SunIcon({ className }: IconProps) {
+    return (
+        <svg viewBox="0 0 24 24" fill="none" className={className} aria-hidden="true">
+            <circle cx="12" cy="12" r="4" stroke="currentColor" strokeWidth={1.6} />
+            <path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M5.3 18.7l1.4-1.4M17.3 6.7l1.4-1.4" stroke="currentColor" strokeWidth={1.6} strokeLinecap="round" />
+        </svg>
+    );
+}
+
+export function MoonIcon({ className }: IconProps) {
+    return (
+        <svg viewBox="0 0 24 24" fill="none" className={className} aria-hidden="true">
+            <path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5Z" stroke="currentColor" strokeWidth={1.6} strokeLinejoin="round" />
+        </svg>
+    );
+}
+
+export function VolumeIcon({ className }: IconProps) {
+    return (
+        <svg viewBox="0 0 24 24" fill="none" className={className} aria-hidden="true">
+            <path d="M4 9.5v5h3.5L12 18.5v-13L7.5 9.5H4Z" stroke="currentColor" strokeWidth={1.6} strokeLinejoin="round" />
+            <path d="M15.5 9a4 4 0 0 1 0 6M18 6.5a7.5 7.5 0 0 1 0 11" stroke="currentColor" strokeWidth={1.6} strokeLinecap="round" />
+        </svg>
+    );
+}
+
+export function CloseIcon({ className }: IconProps) {
+    return (
+        <svg viewBox="0 0 24 24" fill="none" className={className} aria-hidden="true">
+            <path d="M6 6l12 12M18 6 6 18" stroke="currentColor" strokeWidth={1.6} strokeLinecap="round" />
+        </svg>
+    );
+}
+
+export function CheckIcon({ className }: IconProps) {
+    return (
+        <svg viewBox="0 0 24 24" fill="none" className={className} aria-hidden="true">
+            <path d="m5 12.5 4.5 4.5L19 7.5" stroke="currentColor" strokeWidth={1.8} strokeLinecap="round" strokeLinejoin="round" />
+        </svg>
+    );
+}
+
+export function PlusIcon({ className }: IconProps) {
+    return (
+        <svg viewBox="0 0 24 24" fill="none" className={className} aria-hidden="true">
+            <path d="M12 5v14M5 12h14" stroke="currentColor" strokeWidth={1.6} strokeLinecap="round" />
+        </svg>
+    );
+}
+
+export function HeadphonesIcon({ className }: IconProps) {
+    return (
+        <svg viewBox="0 0 24 24" fill="none" className={className} aria-hidden="true">
+            <path d="M4 15v-3a8 8 0 0 1 16 0v3" stroke="currentColor" strokeWidth={1.6} strokeLinecap="round" />
+            <rect x="3.5" y="14" width="4.5" height="6.5" rx="1.6" stroke="currentColor" strokeWidth={1.6} />
+            <rect x="16" y="14" width="4.5" height="6.5" rx="1.6" stroke="currentColor" strokeWidth={1.6} />
+        </svg>
+    );
+}
