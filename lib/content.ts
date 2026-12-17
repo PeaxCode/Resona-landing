@@ -33,7 +33,7 @@ export function mixFromPad({ x, y }: PadPoint): Mix {
 }
 
 // Focus copy matches the live app's Focus-mode home screen.
-// Relax names are working names for the Relax tab: confirm against the app before launch.
+// Relax names are the site's chosen names for the Relax side.
 export const ACTIVITIES: Activity[] = [
     {
         id: 'deep-work',
